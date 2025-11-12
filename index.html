@@ -1,0 +1,31 @@
+index.html
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>3 Types of JavaScript Demo</title>
+
+  <!-- 1) EXTERNAL SCRIPT -->
+  <!-- 'defer' makes sure the HTML is parsed before app.js runs -->
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1>JavaScript: External, Internal, Inline</h1>
+    <h2>Internal Script</h2>
+    <button id="intBtn">Show Internal Message</button>
+    <p id="intMsg"></p>
+  </section>
+  <hr />
+
+  <!-- Inline -->
+  <section>
+    <h2>Inline Script</h2>
+    <button onclick="document.getElementById('inlMsg').textContent='hai from inline javascript'">
+      Show Inline Message
+    </button>
+    <p id="inlMsg"></p>
+  </section>
+  </script>
+</body>
+</html>
